@@ -14,7 +14,7 @@ st.set_page_config(
 )
 
 # ---------------- LOAD MODEL ----------------
-model = joblib.load("models/sentiment_model.pkl")
+model = joblib.load("sentiment_model.pkl")
 
 # ---------------- DATABASE ----------------
 conn = sqlite3.connect("feedback.db", check_same_thread=False)
